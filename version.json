@@ -1,25 +1,18 @@
 {
     "produto":  "IfConfereEsocial",
-    "versao":  "2.0.3.0",
+    "versao":  "2.0.3.1",
     "data":  "2026-12-19",
-    "titulo":  "IfConfere eSocial 2.0.3.0",
-    "download":  "https://github.com/ifsales/IfConfereEsocial-Updates/releases/download/v2.0.3.0/IfConfereEsocial_Setup_2.0.3.0.exe",
-    "arquivo":  "IfConfereEsocial_Setup_2.0.3.0.exe",
-    "sha256":  "154f3bd95aa444811b374d2fdfe22ba244846008b35592a466fadc6a8c6061bc",
+    "titulo":  "IfConfere eSocial 2.0.3.1",
+    "download":  "https://github.com/ifsales/IfConfereEsocial-Updates/releases/download/v2.0.3.1/IfConfereEsocial_Setup_2.0.3.1.exe",
+    "arquivo":  "IfConfereEsocial_Setup_2.0.3.1.exe",
+    "sha256":  "f6c87fee1e60e29ab063e1dcc3715b85239cef8a3cf9274d08779d691c63e70b",
     "portable":  {
-                     "arquivo":  "IfConfereEsocial_Portable_2.0.3.0.zip",
-                     "download":  "https://github.com/ifsales/IfConfereEsocial-Updates/releases/download/v2.0.3.0/IfConfereEsocial_Portable_2.0.3.0.zip",
-                     "sha256":  "2e71f2aa24c6126d049e5c8d13bc8ceac4079853579aa19b50728c98709a12d5"
+                     "arquivo":  "IfConfereEsocial_Portable_2.0.3.1.zip",
+                     "download":  "https://github.com/ifsales/IfConfereEsocial-Updates/releases/download/v2.0.3.1/IfConfereEsocial_Portable_2.0.3.1.zip",
+                     "sha256":  "c0ae20118dd2a4be3080a8c0d1fcf123b64ce4b235ed22e6ef53063d2b8d72ce"
                  },
     "obrigatoria":  true,
     "descricao":  [
-                      "Painel mostra, no cartão da linha selecionada, o que fazer em cada inconsistência",
-                      "Totais por CNPJ avisam quando a diferença é falta de retorno (\"Retorno parcial\"), e não de valor",
-                      "Telas folha x eSocial dizem se falta o envio ou se o retorno não está gravado no SIP",
-                      "FGTS Digital compara por CPF e matrícula e só usa as linhas da competência selecionada",
-                      "S-1010 lido pela vigência da rubrica na comparação do que foi enviado",
-                      "\"S-1200/S-1210 não aceito\" deixava de aparecer em vermelho: corrigido",
-                      "Corrigidos autônomo acima do teto, duplo vínculo, base de autônomos pendentes e FGTS do adiantamento de 13º",
-                      "Busca e filtros reunidos numa linha, com botão para limpar"
+                      "O programa continua na barra de tarefas depois do login"
                   ]
 }
