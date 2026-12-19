@@ -1,23 +1,22 @@
 {
     "produto":  "IfConfereEsocial",
-    "versao":  "2.0.1.0",
+    "versao":  "2.0.2.0",
     "data":  "2026-12-19",
-    "titulo":  "IfConfere eSocial 2.0.1.0",
-    "download":  "https://github.com/ifsales/IfConfereEsocial-Updates/releases/download/v2.0.1.0/IfConfereEsocial_Setup_2.0.1.0.exe",
-    "arquivo":  "IfConfereEsocial_Setup_2.0.1.0.exe",
-    "sha256":  "c8be31a990584204504abd2f9b5875094c8dc9274f623896c30c2f5db5abad46",
+    "titulo":  "IfConfere eSocial 2.0.2.0",
+    "download":  "https://github.com/ifsales/IfConfereEsocial-Updates/releases/download/v2.0.2.0/IfConfereEsocial_Setup_2.0.2.0.exe",
+    "arquivo":  "IfConfereEsocial_Setup_2.0.2.0.exe",
+    "sha256":  "6105a4a44d90b397e4470eb8c1b0ccc5309427fcec3ecc17e5943745640e11b0",
     "portable":  {
-                     "arquivo":  "IfConfereEsocial_Portable_2.0.1.0.zip",
-                     "download":  "https://github.com/ifsales/IfConfereEsocial-Updates/releases/download/v2.0.1.0/IfConfereEsocial_Portable_2.0.1.0.zip",
-                     "sha256":  "914f899a66cf0fd2cfc00fc8c5f6f3f946b03bddcf02ce52b2f3498827fe301c"
+                     "arquivo":  "IfConfereEsocial_Portable_2.0.2.0.zip",
+                     "download":  "https://github.com/ifsales/IfConfereEsocial-Updates/releases/download/v2.0.2.0/IfConfereEsocial_Portable_2.0.2.0.zip",
+                     "sha256":  "00a1bb908856116637a3177a999e961f42c1092cd6bf2e9312540e9540e05d49"
                  },
     "obrigatoria":  true,
     "descricao":  [
-                      "Programa novo, no lugar do MVC: painel de inconsistências, FGTS, INSS e IR cruzados com o eSocial",
-                      "Mostra o que foi calculado depois do envio, na folha e nos autônomos",
-                      "Apuração por CNPJ do estabelecimento e aviso de quem está sem estabelecimento",
-                      "Patronal de 20% a partir de 01/2027 e conferência das tabelas com os portais oficiais",
-                      "Atualização automática: versão nova é instalada antes de entrar",
-                      "Remove as versões antigas do MVC que estiverem na mesma pasta"
+                      "Aponta o S-1200 que ficou duplicado com a rescisão (S-2299)",
+                      "Localizar diferença: digite o valor e veja o que o explica, inclusive a soma de duas situações",
+                      "Mostra qual evento causa a diferença, comparando o que foi enviado com a folha",
+                      "Aponta rubrica com incidência errada no eSocial e S-1200 aceito que não libera o S-1210",
+                      "Situação na primeira coluna das telas de conferência"
                   ]
 }
