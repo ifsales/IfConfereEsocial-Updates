@@ -1,22 +1,25 @@
 {
     "produto":  "IfConfereEsocial",
-    "versao":  "2.0.2.0",
+    "versao":  "2.0.3.0",
     "data":  "2026-12-19",
-    "titulo":  "IfConfere eSocial 2.0.2.0",
-    "download":  "https://github.com/ifsales/IfConfereEsocial-Updates/releases/download/v2.0.2.0/IfConfereEsocial_Setup_2.0.2.0.exe",
-    "arquivo":  "IfConfereEsocial_Setup_2.0.2.0.exe",
-    "sha256":  "6105a4a44d90b397e4470eb8c1b0ccc5309427fcec3ecc17e5943745640e11b0",
+    "titulo":  "IfConfere eSocial 2.0.3.0",
+    "download":  "https://github.com/ifsales/IfConfereEsocial-Updates/releases/download/v2.0.3.0/IfConfereEsocial_Setup_2.0.3.0.exe",
+    "arquivo":  "IfConfereEsocial_Setup_2.0.3.0.exe",
+    "sha256":  "154f3bd95aa444811b374d2fdfe22ba244846008b35592a466fadc6a8c6061bc",
     "portable":  {
-                     "arquivo":  "IfConfereEsocial_Portable_2.0.2.0.zip",
-                     "download":  "https://github.com/ifsales/IfConfereEsocial-Updates/releases/download/v2.0.2.0/IfConfereEsocial_Portable_2.0.2.0.zip",
-                     "sha256":  "00a1bb908856116637a3177a999e961f42c1092cd6bf2e9312540e9540e05d49"
+                     "arquivo":  "IfConfereEsocial_Portable_2.0.3.0.zip",
+                     "download":  "https://github.com/ifsales/IfConfereEsocial-Updates/releases/download/v2.0.3.0/IfConfereEsocial_Portable_2.0.3.0.zip",
+                     "sha256":  "2e71f2aa24c6126d049e5c8d13bc8ceac4079853579aa19b50728c98709a12d5"
                  },
     "obrigatoria":  true,
     "descricao":  [
-                      "Aponta o S-1200 que ficou duplicado com a rescisão (S-2299)",
-                      "Localizar diferença: digite o valor e veja o que o explica, inclusive a soma de duas situações",
-                      "Mostra qual evento causa a diferença, comparando o que foi enviado com a folha",
-                      "Aponta rubrica com incidência errada no eSocial e S-1200 aceito que não libera o S-1210",
-                      "Situação na primeira coluna das telas de conferência"
+                      "Painel mostra, no cartão da linha selecionada, o que fazer em cada inconsistência",
+                      "Totais por CNPJ avisam quando a diferença é falta de retorno (\"Retorno parcial\"), e não de valor",
+                      "Telas folha x eSocial dizem se falta o envio ou se o retorno não está gravado no SIP",
+                      "FGTS Digital compara por CPF e matrícula e só usa as linhas da competência selecionada",
+                      "S-1010 lido pela vigência da rubrica na comparação do que foi enviado",
+                      "\"S-1200/S-1210 não aceito\" deixava de aparecer em vermelho: corrigido",
+                      "Corrigidos autônomo acima do teto, duplo vínculo, base de autônomos pendentes e FGTS do adiantamento de 13º",
+                      "Busca e filtros reunidos numa linha, com botão para limpar"
                   ]
 }
