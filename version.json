@@ -1,18 +1,20 @@
 {
     "produto":  "IfConfereEsocial",
-    "versao":  "2.0.3.1",
-    "data":  "2026-12-19",
-    "titulo":  "IfConfere eSocial 2.0.3.1",
-    "download":  "https://github.com/ifsales/IfConfereEsocial-Updates/releases/download/v2.0.3.1/IfConfereEsocial_Setup_2.0.3.1.exe",
-    "arquivo":  "IfConfereEsocial_Setup_2.0.3.1.exe",
-    "sha256":  "f6c87fee1e60e29ab063e1dcc3715b85239cef8a3cf9274d08779d691c63e70b",
+    "versao":  "2.0.4.0",
+    "data":  "2026-12-30",
+    "titulo":  "IfConfere eSocial 2.0.4.0",
+    "download":  "https://github.com/ifsales/IfConfereEsocial-Updates/releases/download/v2.0.4.0/IfConfereEsocial_Setup_2.0.4.0.exe",
+    "arquivo":  "IfConfereEsocial_Setup_2.0.4.0.exe",
+    "sha256":  "01393ee0813d931bec296b54db4e1c4318c57527b1a6a3f1ca4cd512336852c1",
     "portable":  {
-                     "arquivo":  "IfConfereEsocial_Portable_2.0.3.1.zip",
-                     "download":  "https://github.com/ifsales/IfConfereEsocial-Updates/releases/download/v2.0.3.1/IfConfereEsocial_Portable_2.0.3.1.zip",
-                     "sha256":  "c0ae20118dd2a4be3080a8c0d1fcf123b64ce4b235ed22e6ef53063d2b8d72ce"
+                     "arquivo":  "IfConfereEsocial_Portable_2.0.4.0.zip",
+                     "download":  "https://github.com/ifsales/IfConfereEsocial-Updates/releases/download/v2.0.4.0/IfConfereEsocial_Portable_2.0.4.0.zip",
+                     "sha256":  "7658621cc0bcb9c771bfa38533b9110a7341ef15f46c935d6a0dc55fc8ce4d31"
                  },
     "obrigatoria":  true,
     "descricao":  [
-                      "O programa continua na barra de tarefas depois do login"
+                      "IRRF: nova consulta \"IR por mês de pagamento\", com o total que entra na DCTFWeb do mês",
+                      "Painel avisa folha de outra competência paga no mês e folha do mês paga em outro",
+                      "Localizar diferença encontra o IR de rescisão ou férias de outro mês pago na competência"
                   ]
 }
